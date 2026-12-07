@@ -5,7 +5,7 @@
 [![Prisma ORM](https://img.shields.io/badge/Prisma-PostgreSQL-2D3748?style=for-the-badge&logo=prisma)](https://www.prisma.io/)
 [![Android APK](https://img.shields.io/badge/Android%20App-v1.2.2%20Release-214935?style=for-the-badge&logo=android)](https://github.com/sainiks/northeast-dementia-care/releases/latest)
 
-**SevaMitr** is a health platform designed for early cognitive screening, continuous biomarker tracking, and circadian sundowning detection in elderly patients living with dementia in rural and low-resource regions of India (including the North Eastern Region).
+**SevaMitr** is a digital health platform designed for early cognitive screening, continuous biomarker tracking, and circadian sundowning detection in elderly patients living with dementia in rural and low-resource regions of India (including the North Eastern Region).
 
 Coupled with the **Northeast Dementia Care Flutter App**, SevaMitr bridges the gap between rural household monitoring and specialist neurological care.
 
